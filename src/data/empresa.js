@@ -79,6 +79,14 @@ export const empresa = {
       alt: "Foto de Sara Yasmim Gomes Silva",
       descricao:
         "Responsável pelo desenvolvimento de jogos, criação visual e design dos projetos da empresa."
-    }
+    },
+    {
+  nome: "Dean Winchester",
+  cargo: "Analista de Sistemas e Projetos",
+  foto: "/images/dean.png",
+  alt: "Foto de Dean Winchester",
+  descricao:
+    "Responsável pelo planejamento e análise dos projetos, levantamento de requisitos e acompanhamento do desenvolvimento de soluções digitais, garantindo que atendam às necessidades dos usuários."
+}
   ]
 };
