@@ -1,3 +1,4 @@
+
 ---
 import LayoutBase from '../layouts/LayoutBase.astro';
 import Cartao from '../components/Cartao.astro';
@@ -10,6 +11,14 @@ import { empresa } from '../data/empresa.js';
 >
 	<section class="secao">
 		<div class="container">
+
+			<div class="imagem-sede">
+				<img 
+					src="/images/empresa.png" 
+					alt="Sede da StarKode Tecnologias"
+				/>
+			</div>
+
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
 				<p>Deseja construir uma solução de software sob medida para o seu negócio? Entre em contato com a {empresa.nome}!</p>
@@ -37,6 +46,19 @@ import { empresa } from '../data/empresa.js';
 </LayoutBase>
 
 <style>
+	.imagem-sede {
+		margin-bottom: 2rem;
+	}
+
+	.imagem-sede img {
+		width: 100%;
+		height: 350px;
+		object-fit: cover;
+		border-radius: 10px;
+		display: block;
+		 border: 3px solid #F4A6C1;
+	}
+
 	.cabecalho-secao {
 		margin-bottom: 3rem;
 	}
@@ -68,5 +90,11 @@ import { empresa } from '../data/empresa.js';
 
 	.grid-contato p:last-child {
 		margin-bottom: 0;
+	}
+
+	@media (max-width: 600px) {
+		.imagem-sede img {
+			height: 230px;
+		}
 	}
 </style>
